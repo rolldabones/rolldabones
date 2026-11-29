@@ -1,12 +1,14 @@
 # Enterprise AI governance, risk management and compliance
 
-**v2.5.3 · 26 November 2026 (KST)** · the version of this profile, [ECOSYSTEM.md](https://github.com/rolldabones/rolldabones/blob/main/ECOSYSTEM.md) and [CITATION.cff](https://github.com/rolldabones/rolldabones/blob/main/CITATION.cff), which move together.
+**v2.5.4 · 29 November 2026 (KST)** · the version of this profile, [ECOSYSTEM.md](https://github.com/rolldabones/rolldabones/blob/main/ECOSYSTEM.md) and [CITATION.cff](https://github.com/rolldabones/rolldabones/blob/main/CITATION.cff), which move together.
 
 This account publishes the doctrines, methods, instruments and teaching materials of one practice, enterprise AI governance, risk management and compliance (GRC) that is evidence-led and auditable, across twenty-two content repositories mapped in [ECOSYSTEM.md](https://github.com/rolldabones/rolldabones/blob/main/ECOSYSTEM.md).
 
 **On Thanksgiving Day, 26 November 2026, I put this account in order.** Of its twenty-three repositories two are developed, eight are maintained and thirteen are archived as dated editions, which stay readable and citable and receive no corrections. [DISPOSITION.md](https://github.com/rolldabones/rolldabones/blob/main/DISPOSITION.md) says which is which, since when and why.
 
 ## Start here
+
+**Start here: the origin story.** [*The Goalie and the Toolbox*](https://github.com/rolldabones/AI-Governance-Academy/blob/main/the-goalie-and-the-toolbox.md) is the field guide most of this account grew from: what I knew from work before AI, brought up to date, with a map from those tools to what they became here.
 
 Three reader paths, each three links deep, through repositories that are developed or maintained.
 
@@ -78,7 +80,7 @@ This profile repository is licensed under CC BY-NC-SA 4.0 ([LICENSE.md](LICENSE.
 
 ## How to Cite
 
-> Paik, Son-U Michael. *The rolldabones governance ecosystem and doctrine canon*, v2.5.3. GRC Solutions Korea, 2026. https://github.com/rolldabones/rolldabones
+> Paik, Son-U Michael. *The rolldabones governance ecosystem and doctrine canon*, v2.5.4. GRC Solutions Korea, 2026. https://github.com/rolldabones/rolldabones
 
 A machine-readable citation is in [CITATION.cff](CITATION.cff).
 

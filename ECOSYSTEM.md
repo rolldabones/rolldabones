@@ -1,6 +1,6 @@
 # ECOSYSTEM.md
 
-**The rolldabones governance ecosystem · v2.5.3 · 26 November 2026 (Korea Standard Time, KST)**
+**The rolldabones governance ecosystem · v2.5.4 · 29 November 2026 (Korea Standard Time, KST)**
 
 **This is the single canonical map. Every other repository links here from a short "Part of the ecosystem" section rather than duplicating this content. One map, many pointers: duplicated maps drift.**
 
@@ -9,6 +9,8 @@ Everything in this account serves one practice: enterprise AI governance, risk m
 The paragraph above is the summary. The normative statement of the three doctrines lives in [DOCTRINE.md](DOCTRINE.md), beside this file: one definition each, the allocation lifecycle, the drafting rule reserving liability language for where liability genuinely lands, the statutory analogues and the sanctioned short forms (section 8). Repositories cite DOCTRINE.md rather than restating the doctrines; a repository that compresses a doctrine copies a short form verbatim. The retirement of the account's seven custom GPTs on 1 October 2026 is recorded once in [RETIREMENT.md](RETIREMENT.md), also beside this file.
 
 **From 26 November 2026 each repository is in one of three tiers,** recorded once in [DISPOSITION.md](DISPOSITION.md): developed, where new work is added; maintained, kept correct with no new work planned; and archived, a dated edition that is read-only and receives no corrections. The Tier column below gives each repository's tier. An archived repository keeps its place on this map, because the map describes how the work fits together and every link into it still resolves.
+
+**Start here: the origin story.** [*The Goalie and the Toolbox*](https://github.com/rolldabones/AI-Governance-Academy/blob/main/the-goalie-and-the-toolbox.md), a publication of AI-Governance-Academy, is the field guide most of this account grew from; its Section 25 maps the author's earlier tools to the repositories on this map.
 
 ## Layer 1: Doctrine and method
 
@@ -42,7 +44,7 @@ The paragraph above is the summary. The normative statement of the three doctrin
 | Repository | Role in the set | Tier |
 |---|---|---|
 | [ai-governance-for-boards](https://github.com/rolldabones/ai-governance-for-boards) | Board mandate, operating discipline and value in `handbook.md`, the jurisdiction guides (EU, US, Korea, Vietnam, Australia), Part 6 best practices and CURRENCY.md; where the assessment tools send their "verify with counsel" flags | Maintained |
-| [AI-Governance-Academy](https://github.com/rolldabones/AI-Governance-Academy) | Prompt template pack for client-facing engagements (eight templates) and seventeen client-facing publications, among them *The Boundary and the Limit* and *Final Liability Rests with the Human: Board Reading Guide*, each pointing to the instrument that carries its argument | Maintained |
+| [AI-Governance-Academy](https://github.com/rolldabones/AI-Governance-Academy) | Prompt template pack for client-facing engagements (eight templates) and eighteen client-facing publications, among them *The Boundary and the Limit* and *Final Liability Rests with the Human: Board Reading Guide*, each pointing to the instrument that carries its argument | Maintained |
 | [AI-Governance-Academy-ko-wip](https://github.com/rolldabones/AI-Governance-Academy-ko-wip) | The Academy's publications in Korean: the parallel Korean repository, opening with *The Evidence and the Exit*, a machine draft under the author's line review (초벌 번역, 저자 검토 중), with the English edition as the text of record | Archived |
 | [the-ai-generalist](https://github.com/rolldabones/the-ai-generalist) | One-day corporate workshop for working professionals: a facilitator guide, participant handout, tool map and builder primer covering LLM foundations, a repeatable prompting workflow, tool selection and the AI GRC minimum control set, with the three doctrines applied | Archived |
 
@@ -142,6 +144,6 @@ The Substack essay run closed on 28 August 2026 with *The Handover*. This list i
 
 ## Current state
 
-**As at v2.5.3 (26 November 2026, KST).** Twenty-two content repositories in four layers plus this profile repository: two developed, eight maintained with this profile among them, and thirteen archived as dated editions on 26 November 2026, as [DISPOSITION.md](DISPOSITION.md) records. [DOCTRINE.md](DOCTRINE.md), at v1.2.6, states the three doctrines and the section 8 short forms; [RETIREMENT.md](RETIREMENT.md) records the retirement of the seven custom GPTs; [ACCEPTANCE.md](ACCEPTANCE.md) states when an instrument is accepted; [LICENSING.md](LICENSING.md) states the commercial route once; this file, the profile README and CITATION.cff move together under protocol item 5. Every change to them is logged in [HISTORY.md](HISTORY.md), newest first.
+**As at v2.5.4 (29 November 2026, KST).** Twenty-two content repositories in four layers plus this profile repository: two developed, eight maintained with this profile among them, and thirteen archived as dated editions on 26 November 2026, as [DISPOSITION.md](DISPOSITION.md) records. [DOCTRINE.md](DOCTRINE.md), at v1.2.6, states the three doctrines and the section 8 short forms; [RETIREMENT.md](RETIREMENT.md) records the retirement of the seven custom GPTs; [ACCEPTANCE.md](ACCEPTANCE.md) states when an instrument is accepted; [LICENSING.md](LICENSING.md) states the commercial route once; this file, the profile README and CITATION.cff move together under protocol item 5. Every change to them is logged in [HISTORY.md](HISTORY.md), newest first.
 
 Final Liability rests with the Human.
