@@ -46,7 +46,7 @@ Nothing was deleted, merged, renamed or moved, so every link into this account r
 | [AI-GRC-Master-List-of-Questions](https://github.com/rolldabones/AI-GRC-Master-List-of-Questions) | Archived | 26 November 2026, at v1.2.8 | The input set of AI-GRC-Copilot, archived with it | Everything, at its final release |
 | [Contract-Mechanism-Review-Assistant](https://github.com/rolldabones/Contract-Mechanism-Review-Assistant) | Archived | 26 November 2026, at v1.5.1 | The same as the other prompt instruments | Everything, at its final release |
 | [the-ai-generalist](https://github.com/rolldabones/the-ai-generalist) | Archived | 26 November 2026, at v2.1.1 | A one-day workshop that I bring current for each engagement, not in public | Everything, at its final release |
-| [AI-Governance-Academy-ko-wip](https://github.com/rolldabones/AI-Governance-Academy-ko-wip) | Archived | 26 November 2026, at v0.2.2 | I am limiting Korean to the book; this draft never had my line review | Everything, at its final release |
+| [AI-Governance-Academy-ko-wip](https://github.com/rolldabones/AI-Governance-Academy-ko-wip) | Archived | 26 November 2026, at v0.2.2 | I am limiting Korean to the book; this draft never had my line review. Amended 30 November 2026: Korean is limited to the book and to *The Goalie and the Toolbox*, whose Korean edition is kept beside the English in [AI-Governance-Academy](https://github.com/rolldabones/AI-Governance-Academy/blob/main/the-goalie-and-the-toolbox-ko.md); this repository stays archived | Everything, at its final release |
 
 ## The instruments
 
