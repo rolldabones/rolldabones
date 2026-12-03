@@ -1,6 +1,6 @@
 # LICENSING
 
-**How the material in this account may be used · v1.0.1 · 16 November 2026 (Korea Standard Time, KST)**
+**How the material in this account may be used · v1.0.2 · 4 December 2026 (Korea Standard Time, KST)**
 
 **This file states once what the licenses in this account permit, where a Client's use may need more and how to ask. Each repository's README points here in one line. The legal code in each repository's LICENSE file governs. This file is orientation and not legal advice; it varies no license.**
 
@@ -30,7 +30,7 @@ Write to Son-U Michael Paik at sonupaik@gmail.com, naming the repository and the
 
 ## Engagements
 
-An engagement on the offerings ladder of the [profile README](https://github.com/rolldabones) licenses the Client to use the materials it delivers in the Client's own operations, on the terms of the engagement agreement. Any other commercial use is asked for as above.
+An engagement on the offerings ladder of the [profile README](https://github.com/rolldabones) licenses the Client to use the materials it delivers in the Client's own operations, on the terms of the engagement agreement. For use beyond an engagement, start with the license of the material. Commercial use of BY-SA material is permitted on its terms. Ask, as above, for a commercial use of BY-NC-SA material that the public license does not cover.
 
 ## The two licenses do not mix
 
