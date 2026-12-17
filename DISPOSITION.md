@@ -28,8 +28,8 @@ Nothing was deleted, merged, renamed or moved, so every link into this account r
 | [final-liability-rests-with-the-human-book-wip](https://github.com/rolldabones/final-liability-rests-with-the-human-book-wip) | Developed | | The book in progress | Its two instruments, the AI GRC Master Reference (v7.16) and the AI Audit and Due Diligence Checklist (v5.5), dated editions |
 | [rolldabones](https://github.com/rolldabones/rolldabones) | Maintained | | The map, the doctrine and this file | Nothing |
 | [final-liability-rests-with-the-human-ko-wip](https://github.com/rolldabones/final-liability-rests-with-the-human-ko-wip) | Maintained | | The book in Korean, a machine draft under my line review | The two Korean instruments (v7.14 and v5.3), which no longer follow the English |
-| [ai-governance-for-boards](https://github.com/rolldabones/ai-governance-for-boards) | Maintained | | The one maintained statement of law in this account: the European Union, the United States and Korea | The Australia and Vietnam guides, dated guides |
-| [AI-Governance-Academy](https://github.com/rolldabones/AI-Governance-Academy) | Maintained | | The engagement templates on the offerings ladder and the publications | Nothing; a template changes only with a test run logged that day |
+| [ai-governance-for-boards](https://github.com/rolldabones/ai-governance-for-boards) | Developed | | The statement of law in this account: the European Union, the United States and Korea; developed from 17 December 2026 | The Australia and Vietnam guides, dated guides |
+| [AI-Governance-Academy](https://github.com/rolldabones/AI-Governance-Academy) | Developed | | The engagement templates on the offerings ladder and the publications; developed from 17 December 2026 | Nothing; a template changes only with a test run logged that day |
 | [grc-workbook](https://github.com/rolldabones/grc-workbook) | Maintained | | The workbook an engagement builds from | Nothing |
 | [computational-drafting](https://github.com/rolldabones/computational-drafting) | Maintained | | The drafting discipline, complete as written and corrected if wrong | Nothing |
 | [the-ungoverned-channel](https://github.com/rolldabones/the-ungoverned-channel) | Maintained | | A living case study, re-run when the product it studies reaches general availability | Nothing |
@@ -68,6 +68,10 @@ The account review of that date raised 1,570 findings. Every High finding in a f
 2. Whether a prompt still behaves as its last test says. No suite runs on a schedule.
 3. A maintained repository between two monthly checks, except for the dated legal checks in [CURRENCY.md](https://github.com/rolldabones/ai-governance-for-boards/blob/main/CURRENCY.md), which keep their own dates.
 4. The Korean, Vietnamese and Japanese text of the Slow AI Kitchen application, as before.
+
+## Changes of tier
+
+- 17 December 2026 (KST): ai-governance-for-boards and AI-Governance-Academy move from maintained to developed, on Michael Paik's ruling of that day, to take new work on the law and on method. Their first releases of that work are ai-governance-for-boards v1.10.0 and AI-Governance-Academy v1.35.0. Four repositories are now developed, six maintained with the profile repository among them, and thirteen archived.
 
 ## How a decision is reversed
 
