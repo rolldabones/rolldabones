@@ -73,6 +73,10 @@ The account review of that date raised 1,570 findings. Every High finding in a f
 
 - 17 December 2026 (KST): ai-governance-for-boards and AI-Governance-Academy move from maintained to developed, on Michael Paik's ruling of that day, to take new work on the law and on method. Their first releases of that work are ai-governance-for-boards v1.10.0 and AI-Governance-Academy v1.35.0. Four repositories are now developed, six maintained with the profile repository among them, and thirteen archived.
 
+## After the archive
+
+- 19 December 2026 (KST): on Michael Paik's ruling of that day, the production credit lines were removed from all thirteen archived repositories. Each was opened, took one commit and was archived again the same day. The change touches changelog entries in every one of them and one page on how the text was made in two, AI-Governance-Academy-ko-wip and master-prompt-for-in-house-legal-and-compliance. Nothing else changed: each stays a dated edition of 26 November 2026, at the version and tag its row names, and the tag still holds the text as it was archived.
+
 ## How a decision is reversed
 
 A repository leaves the archive by being unarchived on GitHub, followed by a release that removes its banner and a dated line in this file. A maintained repository is archived the same way in reverse: a final release with the banner, then the archive. This arrangement is reviewed on 22 February 2027.

@@ -45,10 +45,10 @@ Scheduled acceptance testing ended on 26 November 2026 (KST), on Michael Paik's 
 
 ## Change log
 
-- v1.2.0 (2026-11-26, KST): the section From 26 November 2026. Scheduled testing ends; a status is the last test; an archived instrument is not run again; a maintained instrument changes only with a run logged that day. Conditions (a) to (g) and the statuses are unchanged. On Michael Paik's ruling of 26 November 2026; prepared with Claude, approved by Michael Paik.
-- v1.1.0 (2026-11-16, KST): the section Evaluations and the Human reviewer, and condition (e) names the reviewer's overruling of a scorer that misread its rule, with the reason recorded and the scorer's verdict kept. On Michael Paik's request and ruling K of 16 November 2026, made on the runs of RedCap-01 v1.3.0 and origami-method v1.6.0; prepared with Claude, approved by Michael Paik. Conditions (a) to (d), (f) and (g) and the statuses are unchanged.
+- v1.2.0 (2026-11-26, KST): the section From 26 November 2026. Scheduled testing ends; a status is the last test; an archived instrument is not run again; a maintained instrument changes only with a run logged that day. Conditions (a) to (g) and the statuses are unchanged. On Michael Paik's ruling of 26 November 2026.
+- v1.1.0 (2026-11-16, KST): the section Evaluations and the Human reviewer, and condition (e) names the reviewer's overruling of a scorer that misread its rule, with the reason recorded and the scorer's verdict kept. On Michael Paik's request and ruling K of 16 November 2026, made on the runs of RedCap-01 v1.3.0 and origami-method v1.6.0. Conditions (a) to (d), (f) and (g) and the statuses are unchanged.
 - v1.0.1 (2026-10-27, KST): the heading reads "ACCEPTANCE" in place of "ACCEPTANCE.md", edited by Michael Paik on GitHub (commit `1411171`); this entry and the masthead were added afterwards, in profile v2.1.5. No rule changed.
-- v1.0.0 (2026-10-26, KST): created in train A of the whole-account review of 24 October 2026; prepared with Claude, approved by Michael Paik.
+- v1.0.0 (2026-10-26, KST): created in train A of the whole-account review of 24 October 2026.
 
 ---
 
