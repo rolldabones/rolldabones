@@ -1,6 +1,6 @@
 # Enterprise AI governance, risk management and compliance
 
-**v2.5.11 · 19 December 2026 (KST)** · the version of this profile, [ECOSYSTEM.md](https://github.com/rolldabones/rolldabones/blob/main/ECOSYSTEM.md) and [CITATION.cff](https://github.com/rolldabones/rolldabones/blob/main/CITATION.cff), which move together.
+**v2.5.12 · 24 December 2026 (KST)** · the version of this profile, [ECOSYSTEM.md](https://github.com/rolldabones/rolldabones/blob/main/ECOSYSTEM.md) and [CITATION.cff](https://github.com/rolldabones/rolldabones/blob/main/CITATION.cff), which move together.
 
 This account publishes the doctrines, methods, instruments and teaching materials of one practice, enterprise AI governance, risk management and compliance (GRC) that is evidence-led and auditable, across twenty-two content repositories mapped in [ECOSYSTEM.md](https://github.com/rolldabones/rolldabones/blob/main/ECOSYSTEM.md).
 
@@ -54,7 +54,7 @@ An engagement on this ladder licenses the Client to use the materials it deliver
 
 ## About the author
 
-I am an attorney, AI auditor and governance architect with 25+ years designing risk systems for cross-border institutions in regulated, high-stakes sectors across Asia, Europe and the US. I have served as an executive and General Counsel for three listed companies, and most recently as General Counsel of BABL AI (2024 to 2026), advancing algorithmic audit and AI certification aligned to the EU AI Act and ISO/IEC 42001.
+I am an attorney, AI auditor and architect with 25+ years designing risk systems for cross-border institutions in regulated, high-stakes sectors across Asia, Europe and the US. I have served as an executive and General Counsel for three listed companies, and most recently as General Counsel of BABL AI (2024 to 2026), advancing algorithmic audit and AI certification aligned to the EU AI Act and ISO/IEC 42001.
 
 This account publishes the AI workflows (the Spellbooks), Tiny Servants and frameworks I use for this work, so they are reusable and inspectable by others who care about the same problems.
 
@@ -80,7 +80,7 @@ This profile repository is licensed under CC BY-NC-SA 4.0 ([LICENSE.md](LICENSE.
 
 ## How to Cite
 
-> Paik, Son-U Michael. *The rolldabones governance ecosystem and doctrine canon*, v2.5.11. GRC Solutions Korea, 2026. https://github.com/rolldabones/rolldabones
+> Paik, Son-U Michael. *The rolldabones governance ecosystem and doctrine canon*, v2.5.12. GRC Solutions Korea, 2026. https://github.com/rolldabones/rolldabones
 
 A machine-readable citation is in [CITATION.cff](CITATION.cff).
 

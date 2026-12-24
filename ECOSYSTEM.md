@@ -1,6 +1,6 @@
 # ECOSYSTEM.md
 
-**The rolldabones governance ecosystem · v2.5.11 · 19 December 2026 (Korea Standard Time, KST)**
+**The rolldabones governance ecosystem · v2.5.12 · 24 December 2026 (Korea Standard Time, KST)**
 
 **This is the single canonical map. Every other repository links here from a short "Part of the ecosystem" section rather than duplicating this content. One map, many pointers: duplicated maps drift.**
 
@@ -18,7 +18,7 @@ The paragraph above is the summary. The normative statement of the three doctrin
 |---|---|---|
 | [grc](https://github.com/rolldabones/grc) | The foundation: the working method on the OCEG (Open Compliance and Ethics Group) GRC Capability Model 3.5 spine (Principled Performance, operating cycle, 20 elements), with four build guides, a 21-prompt pack, six operating templates and FOUR-FRAMES.md for geopolitical sense-making | Archived |
 | [grc-workbook](https://github.com/rolldabones/grc-workbook) | The workbook: a module-by-module instrument for building, augmenting and auditing an integrated GRC capability on the OCEG model, with the three doctrines applied in Part II | Maintained |
-| [slow-ai-kitchen](https://github.com/rolldabones/slow-ai-kitchen) | The method: the twelve-step governed AI methodology with the Enterprise AI Architecture Primer, six derivation modules, the Consultant Workbook, Take-Out, Delivery & Vending Machines, Lean AI, its book and Lean Tiny Servants (in progress) and the web app at [kitchen.grcskorea.com](https://kitchen.grcskorea.com/) | Developed |
+| [slow-ai-kitchen](https://github.com/rolldabones/slow-ai-kitchen) | The method: the twelve-step governed AI methodology with the Enterprise AI Architecture Primer, seven derivation modules, the Consultant Workbook, Take-Out, Delivery & Vending Machines, Lean AI with its finished book and one sample workflow, and the web app at [kitchen.grcskorea.com](https://kitchen.grcskorea.com/) | Developed |
 | [definition-of-done](https://github.com/rolldabones/definition-of-done) | The acceptance doctrine: how done is defined before work begins and confirmed before reliance, the depth work inside the Kitchen's Gates 1, 6 and 7 | Archived |
 | [origami-method](https://github.com/rolldabones/origami-method) | The workflow discipline: a stage-gated method for designing repeatable, safe AI workflows through creases, gates and folds, with the instructions published as the text of record; formerly the Origami Workflow Guide custom GPT, retired 1 October 2026 | Archived |
 | [final-liability-rests-with-the-human-book-wip](https://github.com/rolldabones/final-liability-rests-with-the-human-book-wip) | The argument: the book manuscript developing the Final Liability doctrine, with its two instruments, the AI Audit and Due Diligence Checklist and the AI GRC Master Reference | Developed |
@@ -103,7 +103,7 @@ Doctrine (Layer 1) defines what governed means, the assessment tools (Layer 2) o
 
 ## Published expositions
 
-Eight essays name or carry things that live in this account. They are origin documents rather than repositories, and the repositories state their subjects fresh rather than excerpting them.
+Eight essays and one LinkedIn post name or carry things that live in this account. They are origin documents rather than repositories, and the repositories state their subjects fresh rather than excerpting them.
 
 - [*The Dungeon Is a Legal System*](https://redcaps.substack.com/p/the-dungeon-is-a-legal-system) (July 2026) named **computational drafting**, the discipline canonized in computational-drafting.
 - [*Made to Hold*](https://redcaps.substack.com/p/made-to-hold) (28 July 2026) is the first public exposition of **GRCnext™** and the first public use of **Tiny Servants**.
@@ -113,8 +113,9 @@ Eight essays name or carry things that live in this account. They are origin doc
 - [*Common Notions*](https://redcaps.substack.com/p/common-notions) (8 August 2026) is the historical argument beneath **computational drafting**, drawn from Euclid's *Elements*: unstated assumptions die with their interpreters, which is the case for the form on the way in, and a material assertion must be reconstructible, which is the case for the proof-carrying record on the way out. The record and its template, the claim-evidence matrix, enter the [computational drafting repository](https://github.com/rolldabones/computational-drafting) at v1.2.0.
 - [*The Gods of the New Great Game*](https://redcaps.substack.com/p/the-gods-of-the-new-great-game) (23 August 2026) is the public exposition of the **four-frame method**: four mythological system-hypotheses, Greek, Norse, Kali Yuga and Mandate of Heaven, run as a portfolio with pre-registered discriminators for reading the new Great Game. The method file and its scored Carney exhibit live in [grc](https://github.com/rolldabones/grc) as FOUR-FRAMES.md, entering at that repository's v2.2.0.
 - [*The Handover*](https://redcaps.substack.com/p/the-handover) (28 August 2026) is the user's guide to this account: who, what, when, where, why and how, with the weekly maintenance sweep as the when. It describes the account as it stood in August 2026: the sweep became a monthly one on 26 November 2026, and [DISPOSITION.md](DISPOSITION.md) records which repositories are still maintained.
+- [A LinkedIn post](https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7530589541179740160) (23 November 2026), whose first line is "Aravind Srinivas is candid about what Perplexity is.", is the public exposition of **the organization as the harness**: wrapper, harness and organization are each "the layer that turns a capability it does not own into conduct someone answers for", and AI governance, risk management and compliance is "the specification of the harness, not a layer added after launch." The book takes it up in Chapter 15.
 
-The Substack essay run closed on 28 August 2026 with *The Handover*. This list is complete unless a repository later publishes something an essay first named.
+The Substack essay run closed on 28 August 2026 with *The Handover*. This list is complete unless a repository later publishes something an essay or a post first named.
 
 ## Maintenance protocol
 
@@ -129,7 +130,7 @@ The Substack essay run closed on 28 August 2026 with *The Handover*. This list i
 9. **Reciprocity.** A neighbor pointer is returned: a repository named as a nearest neighbor in another repository's "Part of the ecosystem" section names that repository back, or this file records why not on a line naming both repositories and the words "not returned". The usual reason is the five-neighbor cap of item 3. A one-way pointer that is neither returned nor recorded on that list breaks this item. Added 17 October 2026.
 10. **Disposition.** A repository's tier is recorded in [DISPOSITION.md](DISPOSITION.md) and in the Tier column of this file, and nowhere else. A repository changes tier by a release of its own and a dated line there. Nothing in a developed or maintained repository presents an archived repository as maintained. Added 26 November 2026.
 
-**Pointers not returned (protocol item 9), as at 10 November 2026.** Each line names the repository that does not return a pointer, the repositories whose pointer it does not return and the reason. A line leaves this list when its pointer is returned.
+**Pointers not returned (protocol item 9), as at 15 November 2026.** Each line names the repository that does not return a pointer, the repositories whose pointer it does not return and the reason. A line leaves this list when its pointer is returned.
 
 - AI-Governance-Academy, not returned to AI-Governance-Academy-ko-wip, AI-Impact-Assessment-Tool and origami-method: five-neighbor cap; AI-Governance-Academy lists five nearest neighbors, and it links its Korean edition from the masthead of *The Evidence and the Exit* and from PUBLICATIONS.md instead (15 November 2026).
 - ai-governance-for-boards, not returned to AI-Impact-Assessment-Tool, definition-of-done and the-ai-generalist: five-neighbor cap; ai-governance-for-boards lists five nearest neighbors.
@@ -144,6 +145,6 @@ The Substack essay run closed on 28 August 2026 with *The Handover*. This list i
 
 ## Current state
 
-**As at v2.5.11 (19 December 2026, KST).** Twenty-two content repositories in four layers plus this profile repository: four developed, six maintained with this profile among them, and thirteen archived as dated editions on 26 November 2026, as [DISPOSITION.md](DISPOSITION.md) records. [DOCTRINE.md](DOCTRINE.md), at v1.2.7, states the three doctrines and the section 8 short forms; [RETIREMENT.md](RETIREMENT.md) records the retirement of the seven custom GPTs; [ACCEPTANCE.md](ACCEPTANCE.md) states when an instrument is accepted; [LICENSING.md](LICENSING.md) states the commercial route once; this file, the profile README and CITATION.cff move together under protocol item 5. Every change to them is logged in [HISTORY.md](HISTORY.md), newest first.
+**As at v2.5.12 (24 December 2026, KST).** Twenty-two content repositories in four layers plus this profile repository: four developed, six maintained with this profile among them, and thirteen archived as dated editions on 26 November 2026, as [DISPOSITION.md](DISPOSITION.md) records. [DOCTRINE.md](DOCTRINE.md), at v1.2.9, states the three doctrines and the section 8 short forms; [RETIREMENT.md](RETIREMENT.md) records the retirement of the seven custom GPTs; [ACCEPTANCE.md](ACCEPTANCE.md) states when an instrument is accepted; [LICENSING.md](LICENSING.md) states the commercial route once; this file, the profile README and CITATION.cff move together under protocol item 5. Every change to them is logged in [HISTORY.md](HISTORY.md), newest first.
 
 Final Liability rests with the Human.

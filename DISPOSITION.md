@@ -79,7 +79,7 @@ The account review of that date raised 1,570 findings. Every High finding in a f
 
 ## How a decision is reversed
 
-A repository leaves the archive by being unarchived on GitHub, followed by a release that removes its banner and a dated line in this file. A maintained repository is archived the same way in reverse: a final release with the banner, then the archive. This arrangement is reviewed on 22 February 2027.
+A repository leaves the archive by being unarchived on GitHub, followed by a release that removes its banner and a dated line in this file. A maintained repository is archived the same way in reverse: a final release with the banner, then the archive. This arrangement is reviewed on 25 February 2027.
 
 ## Reaching me
 
