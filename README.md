@@ -1,6 +1,6 @@
 # Enterprise AI governance, risk management and compliance
 
-**v2.5.12 · 24 December 2026 (KST)** · the version of this profile, [ECOSYSTEM.md](https://github.com/rolldabones/rolldabones/blob/main/ECOSYSTEM.md) and [CITATION.cff](https://github.com/rolldabones/rolldabones/blob/main/CITATION.cff), which move together.
+**v2.6.0 · 27 December 2026 (KST)** · the version of this profile, [ECOSYSTEM.md](https://github.com/rolldabones/rolldabones/blob/main/ECOSYSTEM.md) and [CITATION.cff](https://github.com/rolldabones/rolldabones/blob/main/CITATION.cff), which move together.
 
 This account publishes the doctrines, methods, instruments and teaching materials of one practice, enterprise AI governance, risk management and compliance (GRC) that is evidence-led and auditable, across twenty-two content repositories mapped in [ECOSYSTEM.md](https://github.com/rolldabones/rolldabones/blob/main/ECOSYSTEM.md).
 
@@ -25,6 +25,8 @@ Three doctrines run through everything here. The normative statement is [DOCTRIN
 - [**Slow AI**](https://github.com/rolldabones/rolldabones/blob/main/DOCTRINE.md#1-slow-ai): AI that cannot be governed, explained and audited is not deployed; the three tests are conjunctive, and the doctrine is a precondition, not a speed limit.
 - [**Informed Intent**](https://github.com/rolldabones/rolldabones/blob/main/DOCTRINE.md#2-informed-intent): no AI system acts without prior authorization stating its purpose, authority, boundaries and exit, given by a human who meets the five authorizer conditions.
 - [**Final Liability rests with the Human**](https://github.com/rolldabones/rolldabones/blob/main/DOCTRINE.md#3-final-liability-rests-with-the-human): every material outcome attaches to a named human owner with decision rights, oversight and the power to intervene.
+
+Final Liability allocates accountability within the organization. Legal liability follows the law. The law is the floor, and accountability asks for more. That "more" is how we improve, along with the technology. Meeting a doctrine does not show that the law has been met. How the doctrines came to say this is told in [DOCTRINE.md, section 9](https://github.com/rolldabones/rolldabones/blob/main/DOCTRINE.md#9-how-this-changed-a-note-by-the-author).
 
 **GRCnext™** is the operating framework beneath the doctrines. The property it tests is **Global Optionality**: the capacity to preserve or create lawful, authorized and executable choices when a critical service, dependency, provider, jurisdiction, technology or operating assumption becomes unavailable or unacceptable. Its five primitives are Services, Tolerances, Pipes, Switches and Exits, run as an engine in [GRCnext-Copilot](https://github.com/rolldabones/GRCnext-Copilot).
 
@@ -80,7 +82,7 @@ This profile repository is licensed under CC BY-NC-SA 4.0 ([LICENSE.md](LICENSE.
 
 ## How to Cite
 
-> Paik, Son-U Michael. *The rolldabones governance ecosystem and doctrine canon*, v2.5.12. GRC Solutions Korea, 2026. https://github.com/rolldabones/rolldabones
+> Paik, Son-U Michael. *The rolldabones governance ecosystem and doctrine canon*, v2.6.0. GRC Solutions Korea, 2026. https://github.com/rolldabones/rolldabones
 
 A machine-readable citation is in [CITATION.cff](CITATION.cff).
 
