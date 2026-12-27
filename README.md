@@ -1,6 +1,6 @@
 # Enterprise AI governance, risk management and compliance
 
-**v2.6.0 · 27 December 2026 (KST)** · the version of this profile, [ECOSYSTEM.md](https://github.com/rolldabones/rolldabones/blob/main/ECOSYSTEM.md) and [CITATION.cff](https://github.com/rolldabones/rolldabones/blob/main/CITATION.cff), which move together.
+**v2.6.1 · 28 December 2026 (KST)** · the version of this profile, [ECOSYSTEM.md](https://github.com/rolldabones/rolldabones/blob/main/ECOSYSTEM.md) and [CITATION.cff](https://github.com/rolldabones/rolldabones/blob/main/CITATION.cff), which move together.
 
 This account publishes the doctrines, methods, instruments and teaching materials of one practice, enterprise AI governance, risk management and compliance (GRC) that is evidence-led and auditable, across twenty-two content repositories mapped in [ECOSYSTEM.md](https://github.com/rolldabones/rolldabones/blob/main/ECOSYSTEM.md).
 
@@ -14,7 +14,7 @@ Three reader paths, each three links deep, through repositories that are develop
 
 - **Board or executive:** [AI Governance for Boards: Handbook](https://github.com/rolldabones/ai-governance-for-boards/blob/main/handbook.md) → [Slow AI for the Chief Legal Officer](https://github.com/rolldabones/AI-Governance-Academy/blob/main/slow-ai-for-the-chief-legal-officer.md) → [*Final Liability Rests with the Human*: Board Reading Guide](https://github.com/rolldabones/AI-Governance-Academy/blob/main/board-reading-guide.md).
 - **Practitioner:** [The Slow AI Kitchen](https://github.com/rolldabones/slow-ai-kitchen) → [Slow AI Cookbook](https://github.com/rolldabones/slow-ai-kitchen/blob/main/slow-ai-cookbook.md) → [The GRC Workbook](https://github.com/rolldabones/grc-workbook).
-- **Builder:** [Computational Drafting](https://github.com/rolldabones/computational-drafting) → [Enterprise AI Architecture Primer](https://github.com/rolldabones/slow-ai-kitchen/blob/main/enterprise-ai-architecture-primer.md) → [GRCnext-Copilot: Start here](https://github.com/rolldabones/GRCnext-Copilot/blob/main/START-HERE.md).
+- **Builder:** [Computational Drafting](https://github.com/rolldabones/computational-drafting) → [Enterprise AI Architecture Primer](https://github.com/rolldabones/slow-ai-kitchen/blob/main/primer/README.md) → [GRCnext-Copilot: Start here](https://github.com/rolldabones/GRCnext-Copilot/blob/main/START-HERE.md).
 
 The archived editions, RedCap-00, The Definition of Done and The Origami Method among them, are listed in [DISPOSITION.md](https://github.com/rolldabones/rolldabones/blob/main/DISPOSITION.md).
 
@@ -82,7 +82,7 @@ This profile repository is licensed under CC BY-NC-SA 4.0 ([LICENSE.md](LICENSE.
 
 ## How to Cite
 
-> Paik, Son-U Michael. *The rolldabones governance ecosystem and doctrine canon*, v2.6.0. GRC Solutions Korea, 2026. https://github.com/rolldabones/rolldabones
+> Paik, Son-U Michael. *The rolldabones governance ecosystem and doctrine canon*, v2.6.1. GRC Solutions Korea, 2026. https://github.com/rolldabones/rolldabones
 
 A machine-readable citation is in [CITATION.cff](CITATION.cff).
 

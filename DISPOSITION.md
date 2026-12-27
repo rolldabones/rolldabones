@@ -12,8 +12,8 @@ One person cannot keep twenty-three repositories correct. A repository that look
 
 Every repository in this account is in one of three tiers from 26 November 2026 (KST).
 
-- **Developed.** New work is being added.
-- **Maintained.** Kept correct, with no new work planned. It is checked on the first Monday of each month, and an error of law, or anything else that would mislead a reader, is corrected on the day it is found.
+- **Developed.** New work was being added when the tier was set. From 21 December 2026 no new module, chapter or publication is planned (see [Changes of tier](#changes-of-tier)).
+- **Maintained.** Kept correct, with no new work planned. From 26 December 2026 it is checked every week and ruled on at a monthly gate on the third Monday, and an error of law, or anything else that would mislead a reader, is corrected on the day it is found.
 - **Archived.** A dated edition. The repository is read-only on GitHub from the date in the table and receives no corrections, legal ones included: a reader verifies every statement of law, regulation or standard against a current primary source before relying on it.
 
 Nothing was deleted, merged, renamed or moved, so every link into this account resolves as it did. Each license still applies, and [LICENSING.md](LICENSING.md) still covers every repository. Each archived repository opens with a banner that gives its edition date and the version to cite.
@@ -24,10 +24,10 @@ Nothing was deleted, merged, renamed or moved, so every link into this account r
 
 | Repository | Tier | Archived on | Why, in one line | What is frozen |
 |---|---|---|---|---|
-| [slow-ai-kitchen](https://github.com/rolldabones/slow-ai-kitchen) | Developed | | The method I work by, and where Lean AI is being built | The Enterprise AI Architecture Primer, a dated edition (v2.2.2, 23 November 2026) |
-| [final-liability-rests-with-the-human-book-wip](https://github.com/rolldabones/final-liability-rests-with-the-human-book-wip) | Developed | | The book in progress | Its two instruments, the AI GRC Master Reference (v7.16) and the AI Audit and Due Diligence Checklist (v5.5), dated editions |
+| [slow-ai-kitchen](https://github.com/rolldabones/slow-ai-kitchen) | Developed | | The method I work by, with Lean AI, finished and closed to additions on 24 December 2026 | The Enterprise AI Architecture Primer, a dated edition (v2.2.2, 23 November 2026); one line of its Appendix B on European Union law was corrected in place on 28 December 2026 |
+| [final-liability-rests-with-the-human-book-wip](https://github.com/rolldabones/final-liability-rests-with-the-human-book-wip) | Developed | | The book in progress | Its two instruments, the AI GRC Master Reference (v7.16) and the AI Audit and Due Diligence Checklist (v5.5), dated editions; their statements of European Union law were corrected in place on 28 December 2026 |
 | [rolldabones](https://github.com/rolldabones/rolldabones) | Maintained | | The map, the doctrine and this file | Nothing |
-| [final-liability-rests-with-the-human-ko-wip](https://github.com/rolldabones/final-liability-rests-with-the-human-ko-wip) | Maintained | | The book in Korean, a machine draft under my line review | The two Korean instruments (v7.14 and v5.3), which no longer follow the English |
+| [final-liability-rests-with-the-human-ko-wip](https://github.com/rolldabones/final-liability-rests-with-the-human-ko-wip) | Maintained | | The book in Korean, a machine draft under my line review | The two Korean instruments (v7.14 and v5.3), which no longer follow the English; their statements of European Union law were corrected in place on 28 December 2026 |
 | [ai-governance-for-boards](https://github.com/rolldabones/ai-governance-for-boards) | Developed | | The statement of law in this account: the European Union, the United States and Korea; developed from 17 December 2026 | The Australia and Vietnam guides, dated guides |
 | [AI-Governance-Academy](https://github.com/rolldabones/AI-Governance-Academy) | Developed | | The engagement templates on the offerings ladder and the publications; developed from 17 December 2026 | Nothing; a template changes only with a test run logged that day |
 | [grc-workbook](https://github.com/rolldabones/grc-workbook) | Maintained | | The workbook an engagement builds from | Nothing |
@@ -50,7 +50,7 @@ Nothing was deleted, merged, renamed or moved, so every link into this account r
 
 ## The instruments
 
-Scheduled acceptance testing ended on 26 November 2026. Each instrument's status in [ECOSYSTEM.md](ECOSYSTEM.md#instrument-status) is its last test, with the run, the date and the model, and it stays as it reads: no "Not accepted" was removed or softened for the archive. An archived instrument is never run again. An instrument in a maintained repository changes only with a run logged that day under [ACCEPTANCE.md](ACCEPTANCE.md). Run transcripts stay where they are in each archived repository, frozen at its final release.
+Scheduled acceptance testing ended on 26 November 2026. Each instrument's status in [ECOSYSTEM.md](ECOSYSTEM.md#instrument-status) is its last test, with the run, the date and the model, and it stays as it reads: no "Not accepted" was removed or softened for the archive. An archived instrument is never run again. An instrument in a developed or maintained repository changes only with a run logged that day under [ACCEPTANCE.md](ACCEPTANCE.md). Run transcripts stay where they are in each archived repository, frozen at its final release.
 
 ## The review of 10 November 2026
 
@@ -66,12 +66,13 @@ The account review of that date raised 1,570 findings. Every High finding in a f
 
 1. Anything in an archived repository: its law, its links, the models its tests name.
 2. Whether a prompt still behaves as its last test says. No suite runs on a schedule.
-3. A maintained repository between two monthly checks, except for the dated legal checks in [CURRENCY.md](https://github.com/rolldabones/ai-governance-for-boards/blob/main/CURRENCY.md), which keep their own dates.
+3. A maintained repository between two weekly checks, except for the dated legal checks in [CURRENCY.md](https://github.com/rolldabones/ai-governance-for-boards/blob/main/CURRENCY.md), which keep their own dates.
 4. The Korean, Vietnamese and Japanese text of the Slow AI Kitchen application, as before.
 
 ## Changes of tier
 
 - 17 December 2026 (KST): ai-governance-for-boards and AI-Governance-Academy move from maintained to developed, on Michael Paik's ruling of that day, to take new work on the law and on method. Their first releases of that work are ai-governance-for-boards v1.10.0 and AI-Governance-Academy v1.35.0. Four repositories are now developed, six maintained with the profile repository among them, and thirteen archived.
+- 21 December 2026 (KST): on Michael Paik's ruling of that day, the four developed repositories keep their tier and are corrected and maintained only. No new module, chapter or publication is planned. Lean AI, the last program, closed on 24 December 2026.
 
 ## After the archive
 
