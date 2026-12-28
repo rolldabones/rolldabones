@@ -32,7 +32,7 @@ Nothing was deleted, merged, renamed or moved, so every link into this account r
 | [AI-Governance-Academy](https://github.com/rolldabones/AI-Governance-Academy) | Developed | | The engagement templates on the offerings ladder and the publications; developed from 17 December 2026 | Nothing; a template changes only with a test run logged that day |
 | [grc-workbook](https://github.com/rolldabones/grc-workbook) | Maintained | | The workbook an engagement builds from | Nothing |
 | [computational-drafting](https://github.com/rolldabones/computational-drafting) | Maintained | | The drafting discipline, complete as written and corrected if wrong | Nothing |
-| [the-ungoverned-channel](https://github.com/rolldabones/the-ungoverned-channel) | Maintained | | A living case study, re-run when the product it studies reaches general availability | Nothing |
+| [the-ungoverned-channel](https://github.com/rolldabones/the-ungoverned-channel) | Maintained | | A living case study, re-run when the product it studies reached general availability on 8 December 2026 | Nothing |
 | [GRCnext-Copilot](https://github.com/rolldabones/GRCnext-Copilot) | Maintained | | The GRCnext™ method | Its prompts, at their last test |
 | [definition-of-done](https://github.com/rolldabones/definition-of-done) | Archived | 26 November 2026, at v1.4.3 | Doctrine, complete as written | Everything, at its final release |
 | [grc](https://github.com/rolldabones/grc) | Archived | 26 November 2026, at v2.4.4 | The method on the OCEG model, complete as written; the quarterly scoring of FOUR-FRAMES.md stops with it | Everything, at its final release |
