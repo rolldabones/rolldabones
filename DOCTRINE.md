@@ -1,6 +1,6 @@
 # DOCTRINE.md
 
-**The rolldabones doctrine canon · v1.3.1 · 28 December 2026 (Korea Standard Time, KST)**
+**The rolldabones doctrine canon · v1.4.0 · 30 December 2026 (Korea Standard Time, KST)**
 
 **This file, beside [ECOSYSTEM.md](ECOSYSTEM.md), is the single normative statement of the three doctrines. [ECOSYSTEM.md](ECOSYSTEM.md) keeps its one-paragraph summary and points here. Every other repository uses these definitions exactly as stated and adds instruments, not doctrine.**
 
@@ -100,6 +100,72 @@ The doctrines are sequential, not parallel.
 
 A failure in any one collapses the others. A system that was never authorized has no named owner, because there was no specification to name one in; when one is found, the matter is escalated to the accountable executive under the allocation in section 3 (the book, Chapter 7) and, above that executive, to the management body. The executive who owns the business outcome it serves directs containment, identifies anyone who relied on its output and records the discovery and its disposition; no owner is named after the fact. A deployment that was authorized and then acts outside its mandate is a different case: it has a specification and a named owner, who responds as section 3.1 states. An unauditable system cannot support confirmation, because there is nothing to confirm against. And where no human holds decision rights, the authorization was to nobody.
 
+### 4.1 The conditions of accountability
+
+**An organization that relies on a person's judgment assumes responsibility for the conditions under which that judgment is exercised.**
+
+Those conditions must exist when the judgment is required. The organization must be able to demonstrate that they existed.
+
+This obligation extends to every person whose judgment, intervention or restraint forms part of the organization's defenses, whether or not that person is the Human who bears Final Liability.
+
+The words of this section describe accountability inside the enterprise. "Assumes responsibility" is used in its plain sense and not as the term of art in negligence. Nothing here determines anyone's legal liability, which follows the law.
+
+#### Informed Intent
+
+Where the care due depends on a person intervening, the authorization must establish what that person needs to know, what evidence will be available, what authority the person holds, how much time the person will have and whether the person can exercise that authority without penalty.
+
+The five conditions of the authorizer must survive the delegation, to the extent the exercise of judgment requires them.
+
+Where production, cost or time requirements conflict with the care due, those who established the requirements must resolve the conflict. They may not leave its resolution to someone who lacks the authority to change them.
+
+The care due takes precedence.
+
+A person entrusted with the work may invoke the agreed stop in good faith for a reason nobody anticipated. Doing so carries no penalty. The authority to stop confers no additional authority to proceed.
+
+#### Slow AI
+
+The organization must establish the governability of the work as it will actually be performed.
+
+Where the design depends on intervention, test the intervention with the people expected to make it, under the conditions in which it may become necessary. Include competing demands, incomplete information, degraded operation and the sudden return of work that automation has left them little occasion to practice.
+
+Establish that they can recognize the difficulty, understand the available choices, intervene in time and determine whether the intervention worked.
+
+An organization that relies on a competence must provide for its preservation.
+
+Examine successful operations as well as failures. Establish what people detected, corrected, prevented or compensated for in the course of producing an acceptable result.
+
+**The performance of a system with human intervention is evidence of the performance of that arrangement. It does not, by itself, establish the performance of an arrangement from which the intervention has been removed.**
+
+Before reducing supervision, changing staffing, increasing volume or extending delegated authority, identify the protections the change may remove. Demonstrate how the necessary protections will be maintained and examine the new opportunities for failure the change introduces.
+
+A material change in the conditions on which the authorization relied requires reconsideration of the authorization. Where the change could alter what the system does or the care it is due, section 2 requires a new one. Where the care due can no longer be provided, the remedies of section 3.1 apply. If they do not restore it, invoke the exit.
+
+#### Final Liability
+
+The organization remains accountable. The Human answers for the material outcome for as long as anyone relies upon it.
+
+The allocation of Final Liability leaves intact the responsibility of those who designed the system, selected it, established its operating conditions, determined its resources, authorized its use or overruled an objection to it. Each answers for the decisions within that person's authority.
+
+Accountability, causation and culpability are separate matters.
+
+Accountability is allocated in accordance with section 3.1.
+
+Causation is established by examining the circumstances that produced the outcome, including the interaction of circumstances that might individually have been insufficient to produce it.
+
+Culpability requires evidence of the conduct in question, the obligations of the person concerned and what that person could reasonably have known and done at the time.
+
+The standard by which conduct is examined must be the same whether the outcome was favorable or adverse.
+
+A finding concerning one person's conduct does not conclude the examination of the decisions of others. The absence of evidence that the organization provided the conditions necessary for intervention cannot be treated as evidence that the person failed to exercise it.
+
+The obligation to contain harm, identify affected persons, explain what is known and provide a means of correction continues while causation and culpability remain under examination.
+
+Where the organization's account of a failure changes, the organization must correct the earlier account with those to whom it was given.
+
+The law, including privilege, governs when, how and to whom these accounts are given. It does not excuse delay in containing the harm.
+
+**The Human is named in advance. Fault must be established on the evidence.**
+
 ---
 
 ## 5. The disciplines beneath the doctrines
@@ -163,6 +229,42 @@ So the question became how much care is due. I had met it before, as a lawyer. O
 
 The first time, somebody stood behind the reading. The second time nobody had read anything, and we were asked to stand behind that.
 
+I could have described both transactions in two words.
+
+Legal reviewed.
+
+In the first, a considerable number of people had done the work necessary for the Vice Chairman and me to exercise our judgment. In the second, we exercised our judgment and were overruled.
+
+I would like the name of the person who overruled us in the second file as well.
+
+Madeleine Clare Elish gave us the expression "moral crumple zone", in [a paper published in 2019](https://doi.org/10.17351/ests2019.260). Richard Cook had [explained](https://how.complexsystems.fail/), twenty-one years earlier, a good deal about the work the person occupying it might have been doing before the accident.
+
+We have a rather peculiar way of keeping the books.
+
+An experienced employee corrects the machine's work every afternoon. At the end of the quarter, management discovers that the machine has been producing excellent work. The employee is reassigned. The following quarter, management discovers that the remaining employees require additional training.
+
+Somewhere in the exercise we have managed to credit the machine with the employee's work and charge the employees with the machine's mistakes.
+
+There is a further difficulty. People acquire judgment through the exercise of it. We propose to relieve them of the exercise and retain the judgment for emergencies.
+
+I would like to see the arrangements for that.
+
+I have spent much of my professional life asking who had the authority to make a decision. I have become increasingly interested in who established the conditions under which the decision had to be made.
+
+Somebody decided how many people to employ. Somebody decided how much work they would be given. Somebody decided what information they could see, how much time they would have and what would happen to them if they said no.
+
+Those were decisions too.
+
+When I say that Final Liability rests with the Human, I have to be rather careful about the definite article.
+
+I mean the Human who answers for the outcome. I would be mortified to discover that I had furnished an enterprise with a more efficient means of selecting a scapegoat.
+
+An enterprise that expects its people to exercise judgment owes them the conditions in which to exercise it.
+
+An enterprise that proposes to dispense with their judgment should first establish what that judgment has been doing for it.
+
+I would begin with the days on which nothing went wrong.
+
 There's more to doing the right thing than simply following the law. A court decides who was liable, afterwards. Being on the line means saying beforehand what you will answer for.
 
 **Lean AI** is my attempt to make that affordable. It moves the finding of errors into the work, so that the Human's time goes to the decision that has a name on it. It makes care cheaper. It does not make less care due.
@@ -179,6 +281,7 @@ I am also willing to change my mind. William Paley had a name for the opposite, 
 
 ## Change log
 
+- v1.4.0 (2026-12-30, KST): section 4.1, The conditions of accountability, is new, on Michael Paik's instruction of 30 December 2026. This version adds rules. An organization that relies on a person's judgment assumes responsibility for the conditions under which that judgment is exercised, and must be able to demonstrate that they existed. The five authorizer conditions survive delegation to the extent the exercise of judgment requires them. A conflict between production, cost or time and the care due is resolved by those who set the requirements. A good-faith stop carries no penalty. The performance of a system with human intervention does not, by itself, establish its performance without it. Accountability, causation and culpability are separate matters. An account of a failure that changes is corrected, and the law, including privilege, governs how. Section 9 gains a passage on the same subject and is still not normative. No doctrine is added and none renamed; the section 8 short forms are unchanged.
 - v1.3.1 (2026-12-28, KST): section 8 points to the altitude restatements in force under sections 1 to 3, where they have stood since v1.2.4, and not to section 2 alone. One production credit line that the ruling of 19 December 2026 covered is removed from the v1.2.4 entry. No doctrine added, none renamed, no rule varied; the section 8 short forms are unchanged.
 - v1.3.0 (2026-12-27, KST): the doctrines amended for more capable agents, on Michael Paik's rulings of 27 December 2026. This version adds rules. Section 1: an explanation may not rest solely on a model's own account. Section 2: the action authorized may be a bounded class of acts; the authorization states the care due, inside boundaries; the exit is held outside the model's control. Section 3: what Final Liability means in an enterprise. Section 3.1: how accountability attaches to acts inside a class, and when the allocation is defective, the second drawn from the book, Chapter 14. Section 5: Lean AI and the three quantities of care. Section 6: one sentence on AOTL. Section 8: a note beneath the Final Liability form; the short forms are unchanged. Section 9 is new and is not normative. No doctrine is added and none renamed.
 - v1.2.9 (2026-12-24, KST): section 4: when a system that was never authorized is found, the executive who owns the business outcome it serves directs containment, identifies anyone who relied on its output and records the discovery and its disposition; that no owner is named after the fact stands. Section 3.3 gains a third analogue, Article 3(3) of Circular No. 53/2026/TT-NHNN of the State Bank of Vietnam. Section 5 counts seven derivation modules and points to the Five practice rules of the Lean AI module. The count of repositories in the opening is put in a parenthesis. No doctrine added, none renamed, no rule varied, section 8 unchanged.
