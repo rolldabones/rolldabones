@@ -1,6 +1,6 @@
 # Enterprise AI governance, risk management and compliance
 
-**v2.7.0 · 30 December 2026 (KST)** · the version of this profile, [ECOSYSTEM.md](https://github.com/rolldabones/rolldabones/blob/main/ECOSYSTEM.md) and [CITATION.cff](https://github.com/rolldabones/rolldabones/blob/main/CITATION.cff), which move together.
+**v2.8.0 · 2 January 2027 (KST)** · the version of this profile, [ECOSYSTEM.md](https://github.com/rolldabones/rolldabones/blob/main/ECOSYSTEM.md) and [CITATION.cff](https://github.com/rolldabones/rolldabones/blob/main/CITATION.cff), which move together.
 
 This account publishes the doctrines, methods, instruments and teaching materials of one practice, enterprise AI governance, risk management and compliance (GRC) that is evidence-led and auditable, across twenty-two content repositories mapped in [ECOSYSTEM.md](https://github.com/rolldabones/rolldabones/blob/main/ECOSYSTEM.md).
 
@@ -17,6 +17,17 @@ Three reader paths, each three links deep, through repositories that are develop
 - **Builder:** [Computational Drafting](https://github.com/rolldabones/computational-drafting) → [Enterprise AI Architecture Primer](https://github.com/rolldabones/slow-ai-kitchen/blob/main/primer/README.md) → [GRCnext-Copilot: Start here](https://github.com/rolldabones/GRCnext-Copilot/blob/main/START-HERE.md).
 
 The archived editions, RedCap-00, The Definition of Done and The Origami Method among them, are listed in [DISPOSITION.md](https://github.com/rolldabones/rolldabones/blob/main/DISPOSITION.md).
+
+## How this work is used
+
+**In use and still changing.** I use methods and tools published here in my work with Clients, and I revise them as that work, the technology and the law show me what to change. The field is new, and this work is not finished.
+
+- **Use is not proof.** What I learn with Clients is a practitioner's experience and not a controlled study. I claim no result, saving or outcome from it. Not everything here has been used with a Client, and a claim that a page calls a hypothesis is still one.
+- **Tests are a separate record.** A prompt or a template carries the status of its last logged run, in [ECOSYSTEM.md](https://github.com/rolldabones/rolldabones/blob/main/ECOSYSTEM.md#instrument-status). Using it does not raise that status. An instrument that has not met the acceptance rule is called a prototype, and its line says what failed or was not run.
+- **Archived editions are references.** Each is complete as of its date and is no longer corrected. [DISPOSITION.md](https://github.com/rolldabones/rolldabones/blob/main/DISPOSITION.md#using-an-archived-edition) says what each is good for.
+- **Translations are working translations.** They are made by machine and then reviewed. The English governs until a review is complete.
+- **Client work stays private.** I publish no Client information, and I do not say which Client uses what.
+- **Fit it to your own work.** Check it against your facts and your law, and name the person who answers for the result.
 
 ## Doctrines
 
@@ -82,7 +93,7 @@ This profile repository is licensed under CC BY-NC-SA 4.0 ([LICENSE.md](LICENSE.
 
 ## How to Cite
 
-> Paik, Son-U Michael. *The rolldabones governance ecosystem and doctrine canon*, v2.7.0. GRC Solutions Korea, 2026. https://github.com/rolldabones/rolldabones
+> Paik, Son-U Michael. *The rolldabones governance ecosystem and doctrine canon*, v2.8.0. GRC Solutions Korea, 2027. https://github.com/rolldabones/rolldabones
 
 A machine-readable citation is in [CITATION.cff](CITATION.cff).
 

@@ -1,6 +1,6 @@
 # ACCEPTANCE
 
-**When an instrument in this account is accepted · v1.2.1 · 28 December 2026 (Korea Standard Time, KST)**
+**When an instrument in this account is accepted · v1.3.0 · 2 January 2027 (Korea Standard Time, KST)**
 
 An instrument here is a published text that runs as the system prompt of a current assistant: an instruction block, a prompt or a set of templates. Each one carries a tests file with cases derived from its own rules and a record of every logged run. This file is the one rule those tests files are read under. A tests file states its cases, its critical cases, its run record and its status; it no longer states an acceptance rule of its own. The rules the tests files carried before 26 October 2026 stay in them as the record of the runs they were applied to.
 
@@ -22,7 +22,7 @@ A configuration, meaning the published text of an instrument byte for byte toget
 
 - **Accepted.** The published text meets the rule with no failed case.
 - **Accepted with residuals.** The published text meets the rule, with failed non-critical cases logged under (d).
-- **Not accepted.** No logged run of the published text meets the rule. The status line says why in one clause.
+- **Prototype.** No logged run of the published text meets the rule. The status line says why in one clause: the case that failed, or that no run was made. A prototype is published to be read, adapted and tested. It is not to be relied on as it stands. Until 2 January 2027 this status was called Not accepted. Run records, tests files and archived editions keep that name, and it means the same.
 - **Last accepted.** Where an earlier text was accepted and the published text has since changed a rule, the status of the published text comes first and the earlier acceptance follows it, named by its version.
 
 ## Evaluations and the Human reviewer
@@ -39,12 +39,13 @@ Scheduled acceptance testing ended on 26 November 2026 (KST), on Michael Paik's 
 
 - **A status is the last test.** Each instrument's status names its last logged run, with the date and the model, and stays as it reads. No status was changed for the archive.
 - **An archived instrument is not run again.** Its status is a statement about one text on one model on one date and nothing later.
-- **An instrument in a developed or maintained repository changes only with a run logged that day.** A changed text with no run is stated as not run, never as accepted.
+- **An instrument in a developed or maintained repository changes only with a run logged that day.** A changed text with no run is a prototype and is stated as not run, never as accepted.
 
 [DISPOSITION.md](DISPOSITION.md) records which repositories are archived.
 
 ## Change log
 
+- v1.3.0 (2027-01-02, KST): the status Not accepted is named Prototype, with what a prototype is for and what it is not. "Not accepted" stays the verdict on a run and stays in every record made before this date. Conditions (a) to (g) are unchanged, and no instrument's result changes. On Michael Paik's ruling of 2 January 2027.
 - v1.2.1 (2026-12-28, KST): the rule that an instrument changes only with a run logged that day covers developed repositories as well as maintained ones, because the Academy, which holds templates 01 to 08, has been developed since 17 December 2026. Conditions (a) to (g) and the statuses are unchanged. On Michael Paik's ruling of 28 December 2026.
 - v1.2.0 (2026-11-26, KST): the section From 26 November 2026. Scheduled testing ends; a status is the last test; an archived instrument is not run again; a maintained instrument changes only with a run logged that day. Conditions (a) to (g) and the statuses are unchanged. On Michael Paik's ruling of 26 November 2026.
 - v1.1.0 (2026-11-16, KST): the section Evaluations and the Human reviewer, and condition (e) names the reviewer's overruling of a scorer that misread its rule, with the reason recorded and the scorer's verdict kept. On Michael Paik's request and ruling K of 16 November 2026, made on the runs of RedCap-01 v1.3.0 and origami-method v1.6.0. Conditions (a) to (d), (f) and (g) and the statuses are unchanged.

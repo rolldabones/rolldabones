@@ -27,7 +27,7 @@ Nothing was deleted, merged, renamed or moved, so every link into this account r
 | [slow-ai-kitchen](https://github.com/rolldabones/slow-ai-kitchen) | Developed | | The method I work by, with Lean AI, finished and closed to additions on 24 December 2026 | The Enterprise AI Architecture Primer, a dated edition (v2.2.2, 23 November 2026); one line of its Appendix B on European Union law was corrected in place on 28 December 2026 |
 | [final-liability-rests-with-the-human-book-wip](https://github.com/rolldabones/final-liability-rests-with-the-human-book-wip) | Developed | | The book in progress | Its two instruments, the AI GRC Master Reference (v7.16) and the AI Audit and Due Diligence Checklist (v5.5), dated editions; their statements of European Union law were corrected in place on 28 December 2026 |
 | [rolldabones](https://github.com/rolldabones/rolldabones) | Maintained | | The map, the doctrine and this file | Nothing |
-| [final-liability-rests-with-the-human-ko-wip](https://github.com/rolldabones/final-liability-rests-with-the-human-ko-wip) | Maintained | | The book in Korean, a machine draft under my line review | The two Korean instruments (v7.14 and v5.3), which no longer follow the English; their statements of European Union law were corrected in place on 28 December 2026 |
+| [final-liability-rests-with-the-human-ko-wip](https://github.com/rolldabones/final-liability-rests-with-the-human-ko-wip) | Maintained | | The book in Korean, a working translation in review | The two Korean instruments (v7.14 and v5.3), which no longer follow the English; their statements of European Union law were corrected in place on 28 December 2026 |
 | [ai-governance-for-boards](https://github.com/rolldabones/ai-governance-for-boards) | Developed | | The statement of law in this account: the European Union, the United States and Korea; developed from 17 December 2026 | The Australia and Vietnam guides, dated guides |
 | [AI-Governance-Academy](https://github.com/rolldabones/AI-Governance-Academy) | Developed | | The engagement templates on the offerings ladder and the publications; developed from 17 December 2026 | Nothing; a template changes only with a test run logged that day |
 | [grc-workbook](https://github.com/rolldabones/grc-workbook) | Maintained | | The workbook an engagement builds from | Nothing |
@@ -48,9 +48,20 @@ Nothing was deleted, merged, renamed or moved, so every link into this account r
 | [the-ai-generalist](https://github.com/rolldabones/the-ai-generalist) | Archived | 26 November 2026, at v2.1.1 | A one-day workshop that I bring current for each engagement, not in public | Everything, at its final release |
 | [AI-Governance-Academy-ko-wip](https://github.com/rolldabones/AI-Governance-Academy-ko-wip) | Archived | 26 November 2026, at v0.2.2 | I am limiting Korean to the book; this draft never had my line review. Amended 30 November 2026: Korean is limited to the book and to *The Goalie and the Toolbox*, whose Korean edition is kept beside the English in [AI-Governance-Academy](https://github.com/rolldabones/AI-Governance-Academy/blob/main/the-goalie-and-the-toolbox-ko.md); this repository stays archived. Amended 16 December 2026: the guide also has a Vietnamese edition, kept beside the English in [AI-Governance-Academy](https://github.com/rolldabones/AI-Governance-Academy/blob/main/the-goalie-and-the-toolbox-vi.md) | Everything, at its final release |
 
+## Using an archived edition
+
+An archived edition has stopped. It has not been withdrawn. Each is kept as it stood on 26 November 2026, and each is still of use for something:
+
+- **Methods, complete as written:** definition-of-done, grc and origami-method. Read them for the method.
+- **Prompt instruments:** AI-Impact-Assessment-Tool, risk-informed-decision-making-prompt, RedCap-00, RedCap-01, master-prompt-for-in-house-legal-and-compliance, AI-GRC-Copilot and Contract-Mechanism-Review-Assistant. Some were accepted at their last test and some are prototypes; [ECOSYSTEM.md](ECOSYSTEM.md#instrument-status) says which. Use one as a starting point: bring its law and its model up to date, then run it on your own cases before you rely on it.
+- **Questions and teaching material:** AI-GRC-Master-List-of-Questions, and the-ai-generalist, which I bring current for each engagement.
+- **A working translation:** AI-Governance-Academy-ko-wip, made by machine, whose review was not completed.
+
+Pages inside an archived edition may say Not accepted, or BLOCK in the case of the master prompt. Read either as Prototype. The pages are not edited, because a dated edition keeps the words of its date. Added 2 January 2027.
+
 ## The instruments
 
-Scheduled acceptance testing ended on 26 November 2026. Each instrument's status in [ECOSYSTEM.md](ECOSYSTEM.md#instrument-status) is its last test, with the run, the date and the model, and it stays as it reads: no "Not accepted" was removed or softened for the archive. An archived instrument is never run again. An instrument in a developed or maintained repository changes only with a run logged that day under [ACCEPTANCE.md](ACCEPTANCE.md). Run transcripts stay where they are in each archived repository, frozen at its final release.
+Scheduled acceptance testing ended on 26 November 2026. Each instrument's status in [ECOSYSTEM.md](ECOSYSTEM.md#instrument-status) is its last test, with the run, the date and the model, and no result was removed or softened for the archive. From 2 January 2027 the status once called Not accepted is called Prototype ([ACCEPTANCE.md](ACCEPTANCE.md#the-statuses)). The name changed and no result did: each line still says what failed or was not run. An archived instrument is never run again. An instrument in a developed or maintained repository changes only with a run logged that day under [ACCEPTANCE.md](ACCEPTANCE.md). Run transcripts stay where they are in each archived repository, frozen at its final release.
 
 ## The review of 10 November 2026
 
